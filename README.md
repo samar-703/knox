@@ -1,5 +1,4 @@
-Knox - AI agent
-All in one Harness
+Knox - AI agent IDE like cursor
 ## Follow the steps below
 
 First, run the development server
