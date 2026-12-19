@@ -1,7 +1,7 @@
 Knox - AI agent IDE like cursor
 ## Follow the steps below
 
-First, run the development server
+First,run the development server
 
 ```bash
 npm run dev
