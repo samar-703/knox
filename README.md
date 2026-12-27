@@ -24,5 +24,5 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 ## Updated system
 
-This AI coding IDE now supports API key usage from openrouter
+This AI coding IDE now supports API key usage from openrouter.
 
