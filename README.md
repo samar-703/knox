@@ -18,7 +18,7 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 
 ## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the Vercel Platform
+The easiest way to deploy your Next.js app is to use the Vercel Platform.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
 
